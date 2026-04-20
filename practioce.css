@@ -1,0 +1,76 @@
+.box-sizing{
+    background-color: blueviolet;
+    width: 600px;
+    height: 600px;
+    margin: auto;
+    margin-top: 50px;
+    gap: 10px;
+    padding: 10px;
+/* item center using flex */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+/* item center using grid */
+    /* display: grid;
+    place-content: center;
+    place-item: center; */
+
+    /* item center using position relative */
+    /* position: relative; */
+
+}
+.content-box{
+    background-color: red;
+    width: 300px;
+    height: 300px;
+    box-sizing: content-box;
+    padding: 50px;  /*akhane paddint ta bahire kaj kore  */
+    /* position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%); */
+}
+.border-box{
+    background-color: green;
+    width: 300px;
+    height: 300px;
+    box-sizing: border-box;
+    padding: 50px;  /*akhane paddint ta bahire kaj kore  */
+   
+}
+.flag-green{
+    width: 500px;
+    height: 300px;
+    background-color: green;
+
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+
+    position: relative;
+}
+.flag-round-red{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    
+    position: absolute;
+    left: 50%;
+    top: 40%;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+}
+.flag-round-white{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 50%;
+
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
